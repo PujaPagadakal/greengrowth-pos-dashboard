@@ -1,0 +1,6 @@
+line_id,sale_id,product_id,product_name,category,unit_cost,qty,unit_price,line_subtotal,line_discount,line_tax,line_total
+M001,N001,P01,Pre-Roll 1g,Pre-Rolls,4,2,40,80,8,7.2,79.2
+M002,N001,P02,Gummy 10 pc,Edibles,6,1,30,30,3,2.7,29.7
+M003,N002,P03,Flower 3.5 g,Flower,12,1,95,95,9,8.1,94.1
+M004,N003,P04,Vape Cart 1 g,Vape,20,1,70,70,7,6.3,69.3
+M005,N004,P05,Infused Pre-Roll 2g,Pre-Rolls,8,1,120,120,12,10.8,118.8

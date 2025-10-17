@@ -1,0 +1,5 @@
+sale_id,staff_id,staff_name,order_type,ts,subtotal,discount,tax,total,voided,refunded
+N001,S01,Dana,in_store,2025-01-02T11:20:00Z,110,11,9.9,108.9,false,false
+N002,S02,Erin,delivery,2025-01-02T15:50:00Z,95,9,8.1,94.1,false,false
+N003,S03,Frank,in_store,2025-01-03T13:10:00Z,70,7,6.3,69.3,false,false
+N004,S01,Dana,in_store,2025-01-03T17:45:00Z,120,12,10.8,118.8,false,false
